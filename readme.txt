@@ -4,7 +4,7 @@ Tags: image optimizer, compress images, webp, image compression, optimize images
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.9.3
+Stable tag: 0.9.4
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -12,7 +12,7 @@ Image optimizer for site owners and editors to compress and resize JPEG, PNG and
 
 == Description ==
 
-Pixelshed helps site owners and editors compress and resize large JPEG, PNG and WebP photos from phones and cameras in their browser before uploading to WordPress. Each processed upload shows the original and resulting size. The settings page shows estimated savings from eligible uploads recorded by Pixelshed.
+Pixelshed helps site owners and editors compress and resize large JPEG, PNG and WebP photos from phones and cameras in their browser before uploading to WordPress. Each processed upload shows the original and resulting size. Site-wide savings totals are estimates. The browser reports the original size, and the server checks the stored file size. Reports with an original size over 100 times the stored size are excluded from the totals.
 
 Set a maximum image size, JPEG and WebP quality, and a minimum file size. Lower quality may make images smaller and reduce visible detail. Smaller dimensions remove image pixels. WordPress may apply its own image processing after the upload.
 
@@ -78,6 +78,10 @@ If cleanup keeps stopping, check the database and read the `pixelshed_cleanup_fa
 
 == Changelog ==
 
+= 0.9.4 =
+
+* Limit the original size accepted for site-wide savings reports relative to the stored image and clarify how totals are estimated.
+
 = 0.9.3 =
 * Translation files are no longer bundled; translations come from translate.wordpress.org.
 
@@ -93,6 +97,9 @@ If cleanup keeps stopping, check the database and read the `pixelshed_cleanup_fa
 * Compresses the main picture of HDR, multi-picture and motion photo JPEGs by default and removes data appended after it, including Samsung phone data. A setting preserves the original file.
 
 == Upgrade Notice ==
+
+= 0.9.4 =
+Applies a plausibility limit to new site-wide savings reports.
 
 = 0.9.3 =
 Packaging only: translations are delivered by translate.wordpress.org.

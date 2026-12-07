@@ -16,6 +16,7 @@ final class Savings {
 	const OPTION = 'pixelshed_savings';
 	const ROUTE  = '/pixelshed/v1/savings';
 	private const MAX_INPUT = 24 * 1024 * 1024;
+	private const MAX_RATIO = 100;
 	private const MAX_AGE   = 600;
 	private const WINDOW    = 60;
 	private const USER_MAX  = array( 30, 128 * 1024 * 1024 );
@@ -169,7 +170,8 @@ final class Savings {
 		$modified = $stat['mtime'];
 		$uploaded = $stat['size'];
 		if ( $modified > $now || $modified <= $now - self::MAX_AGE ||
-			! is_int( $uploaded ) || $uploaded < 1 || $uploaded >= $input ) {
+			! is_int( $uploaded ) || $uploaded < 1 || $uploaded >= $input ||
+			$uploaded <= intdiv( $input - 1, self::MAX_RATIO ) ) {
 			return self::invalid_upload();
 		}
 		$bytes  = $input - $uploaded;
