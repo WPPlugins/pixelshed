@@ -191,18 +191,24 @@ final class Savings {
 			$previous = $row->option_value ?? null;
 			$stored   = maybe_unserialize( $previous );
 			$stored   = is_array( $stored ) ? $stored : array();
-			$seen     = array_filter( $stored['seen'] ?? array(), static function ( $expires ) use ( $now ) {
+			$seen     = isset( $stored['seen'] ) && is_array( $stored['seen'] ) ? $stored['seen'] : array();
+			$seen     = array_filter( $seen, static function ( $expires ) use ( $now ) {
 				return $expires > $now;
 			} );
 			if ( isset( $seen[ $id ] ) ) {
 				return new \WP_REST_Response( null, 204 );
 			}
-			$rate = ( $stored['rate']['window'] ?? 0 ) >= $window ? $stored['rate'] : array(
-				'window' => $window,
-				'site'   => array( 0, 0 ),
-				'users'  => array(),
-			);
-			$usage = $rate['users'][ $user ] ?? array( 0, 0 );
+			// A damaged option must not stop accounting: unreadable rate data starts a new window.
+			$rate = $stored['rate'] ?? null;
+			if ( ! is_array( $rate ) || ! isset( $rate['window'], $rate['site'], $rate['users'] ) || ! is_int( $rate['window'] ) || $rate['window'] < $window || $rate['window'] > $window + 1 ||
+				! self::is_usage( $rate['site'] ) || ! is_array( $rate['users'] ) ) {
+				$rate = array(
+					'window' => $window,
+					'site'   => array( 0, 0 ),
+					'users'  => array(),
+				);
+			}
+			$usage = isset( $rate['users'][ $user ] ) && self::is_usage( $rate['users'][ $user ] ) ? $rate['users'][ $user ] : array( 0, 0 );
 			if ( ! self::within_limit( $usage, self::USER_MAX, $input ) || ! self::within_limit( $rate['site'], self::SITE_MAX, $input ) ) {
 				return new \WP_Error( 'pixelshed_savings_limited', __( 'Upload savings reached the recording limit. Try again in a minute.', 'pixelshed' ), array( 'status' => 429 ) );
 			}
@@ -259,6 +265,15 @@ final class Savings {
 			$base = str_replace( '\\', '/', $base );
 		}
 		return 0 === strpos( $path, rtrim( $base, '/' ) . '/' );
+	}
+
+	/**
+	 * Check the stored shape of a count and byte pair.
+	 *
+	 * @param mixed $usage Stored value.
+	 */
+	private static function is_usage( $usage ): bool {
+		return is_array( $usage ) && isset( $usage[0], $usage[1] ) && is_int( $usage[0] ) && is_int( $usage[1] );
 	}
 
 	/** Return whether both the count and input size fit this window. */

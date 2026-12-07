@@ -4,7 +4,7 @@ Tags: image optimizer, compress images, webp, image compression, optimize images
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.9.4
+Stable tag: 0.9.5
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -78,6 +78,10 @@ If cleanup keeps stopping, check the database and read the `pixelshed_cleanup_fa
 
 == Changelog ==
 
+= 0.9.5 =
+
+* Keep recording savings when the stored counter data is damaged.
+
 = 0.9.4 =
 
 * Limit the original size accepted for site-wide savings reports relative to the stored image and clarify how totals are estimated.
@@ -97,6 +101,9 @@ If cleanup keeps stopping, check the database and read the `pixelshed_cleanup_fa
 * Compresses the main picture of HDR, multi-picture and motion photo JPEGs by default and removes data appended after it, including Samsung phone data. A setting preserves the original file.
 
 == Upgrade Notice ==
+
+= 0.9.5 =
+Savings counter is more robust.
 
 = 0.9.4 =
 Applies a plausibility limit to new site-wide savings reports.

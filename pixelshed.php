@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Pixelshed – Image Optimizer & Compressor (WebP, JPEG, PNG)
  * Description: Resize and compress JPEG, PNG and WebP in your browser before uploading images to WordPress.
- * Version: 0.9.4
+ * Version: 0.9.5
  * Requires at least: 6.4
  * Requires PHP: 7.4
  * Author: Zydeno
@@ -19,7 +19,7 @@ namespace Pixelshed;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION = '0.9.4';
+const VERSION = '0.9.5';
 const FILE    = __FILE__;
 
 require_once __DIR__ . '/includes/class-settings.php';
