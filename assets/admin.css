@@ -1,0 +1,117 @@
+/* Pixelshed design tokens — shipped as the base of assets/admin.css (scoped to .pixelshed-app).
+   Built to sit inside the WordPress admin: native bg (#f0f0f1), system font, WP focus ring colour logic. */
+.pixelshed-app{
+  --px-ink:#1d2327;        /* text, 15.9:1 on white */
+  --px-muted:#50575e;      /* secondary text, 7.6:1 on white */
+  --px-line:#dcdcde;       /* hairlines */
+  --px-surface:#ffffff;
+  --px-sunk:#f6f7f7;       /* table header, inputs bg */
+  --px-accent:#3b3fa0;     /* indigo: primary actions, links (8.9:1 on white) */
+  --px-accent-ink:#ffffff;
+  --px-accent-soft:#e8e9f8;
+  --px-ok:#1a7f4b;   --px-ok-soft:#e6f4ec;
+  --px-low:#9a5b00;  --px-low-soft:#fcf1dc;   /* amber text 5.3:1 on its soft bg */
+  --px-out:#b32d2e;  --px-out-soft:#fbe8e8;
+  --px-radius:8px;  --px-radius-sm:5px;
+  --px-s1:4px; --px-s2:8px; --px-s3:12px; --px-s4:16px; --px-s5:24px; --px-s6:32px; /* 4px grid */
+  --px-font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;
+  --px-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --px-focus:0 0 0 2px #fff,0 0 0 4px #3b3fa0;
+  font-family:var(--px-font); color:var(--px-ink); font-size:13px; line-height:1.5;
+}
+.pixelshed-app *{box-sizing:border-box}
+.pixelshed-app a{color:var(--px-accent)}
+.pixelshed-app .px-num{font-variant-numeric:tabular-nums}
+.pixelshed-app :focus-visible{outline:none;box-shadow:var(--px-focus);border-radius:var(--px-radius-sm)}
+@media (prefers-reduced-motion:reduce){.pixelshed-app *{transition:none!important;animation:none!important}}
+
+/* Settings and upload components from the Pixelshed mockup. */
+.pixelshed-app.px-settings{max-width:1000px}
+.pixelshed-app[hidden],.pixelshed-app [hidden]{display:none!important}
+.pixelshed-app .px-symbols{position:absolute;overflow:hidden}
+.pixelshed-app h1{font-size:23px;font-weight:400;margin:0 0 16px;padding:0;display:flex;align-items:center;gap:12px}
+.pixelshed-app h1 svg,.pixelshed-app .px-empty svg{color:var(--px-accent)}
+.pixelshed-app svg{flex:none}
+.pixelshed-app .px-panel{background:var(--px-surface);border:1px solid var(--px-line);border-radius:var(--px-radius);margin:0 0 24px;overflow:hidden}
+.pixelshed-app .px-panel>header{padding:16px 24px;border-bottom:1px solid var(--px-line)}
+.pixelshed-app .px-panel>header h2{margin:0;font-size:15px;font-weight:600;line-height:1.5}
+.pixelshed-app .px-panel>header p{margin:2px 0 0;color:var(--px-muted)}
+.pixelshed-app .px-row{display:grid;grid-template-columns:260px minmax(0,1fr);gap:16px;padding:16px 24px;border-bottom:1px solid #f0f0f1}
+.pixelshed-app .px-row:last-child{border:0}
+.pixelshed-app .px-row > b,.pixelshed-app .px-row > label,.pixelshed-app .px-row > div:first-child > :is(b,label){font-weight:600}
+.pixelshed-app .px-help{color:var(--px-muted);font-size:12px;margin-top:2px}
+.pixelshed-app .px-field input[type=number],.pixelshed-app .px-field select{min-height:32px;border:1px solid #8c8f94;border-radius:5px;padding:0 12px;font:13px var(--px-font);background-color:var(--px-surface);max-width:100%}
+.pixelshed-app .px-field select{padding-inline-end:26px}
+.pixelshed-app .px-field input[type=number]{width:100px}
+.pixelshed-app .px-field>div+div{margin-top:8px}
+.pixelshed-app .px-range{display:flex;align-items:center;gap:12px}
+.pixelshed-app .px-range output{min-width:3ch;font-weight:600;font-variant-numeric:tabular-nums}
+.pixelshed-app .px-range input{accent-color:var(--px-accent);width:240px;min-width:0}
+.pixelshed-app .px-btn{display:inline-flex;align-items:center;gap:8px;min-height:32px;padding:0 16px;border-radius:5px;border:1px solid var(--px-accent);background:var(--px-accent);color:#fff;font:600 13px var(--px-font);cursor:pointer;transition:background .12s}
+.pixelshed-app .px-btn:hover{background:#2d3180}
+.pixelshed-app .px-btn.px-secondary{background:var(--px-surface);color:var(--px-accent)}
+.pixelshed-app .px-btn.px-secondary:hover{background:var(--px-accent-soft)}
+.pixelshed-app .px-btn:disabled{opacity:.65;cursor:default}
+.pixelshed-app .px-actions .px-btn{grid-column:2;justify-self:start}
+.pixelshed-app .px-webp-status,.pixelshed-app #px-png-option{margin-top:6px}
+.pixelshed-app .px-roles{border:0;padding:0;margin:6px 0 0;min-width:0}
+.pixelshed-app .px-roles ul{margin:8px 0 0}
+.pixelshed-app .px-preview-header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.pixelshed-app .px-compare{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;padding:16px 24px}
+.pixelshed-app .px-shot{margin:0;border:1px solid var(--px-line);border-radius:var(--px-radius);overflow:hidden}
+.pixelshed-app .px-img{position:relative;aspect-ratio:4/3;background:repeating-conic-gradient(#e9eaee 0 25%,#f6f7f9 0 50%) 0/18px 18px;display:grid;place-items:center;color:var(--px-muted);font-size:12px}
+.pixelshed-app .px-img img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
+.pixelshed-app .px-shot figcaption{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:8px 12px;border-top:1px solid var(--px-line);background:var(--px-sunk)}
+.pixelshed-app .px-shot figcaption b{font-variant-numeric:tabular-nums}
+.pixelshed-app .px-save{display:flex;align-items:center;gap:12px;padding:12px 24px;background:var(--px-accent-soft);color:#24276e;border-top:1px solid var(--px-line);font-weight:600}
+.pixelshed-app .px-stat{display:flex;gap:32px;padding:16px 24px;flex-wrap:wrap}
+.pixelshed-app .px-stat>div{min-width:140px}
+.pixelshed-app .px-stat .px-big{font-size:28px;font-weight:600;line-height:1.1;font-variant-numeric:tabular-nums}
+.pixelshed-app .px-stat .px-sub{color:var(--px-muted)}
+.pixelshed-app .px-file{display:flex;gap:12px;align-items:center;margin:0;padding:10px 16px;border-bottom:1px solid #f0f0f1}
+.pixelshed-app .px-file:last-child{border:0}
+.pixelshed-app .px-thumb{position:relative;display:grid;place-items:center;width:44px;height:44px;border-radius:5px;flex:none}
+.pixelshed-app .px-thumb canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:inherit}
+.pixelshed-app .px-thumb--file{background:var(--px-sunk);color:var(--px-muted)}
+.pixelshed-app .px-thumb--file::before{content:"";width:14px;height:18px;border:1px solid currentColor;border-radius:2px}
+.pixelshed-app .px-thumb--file::after{content:"";position:absolute;width:8px;height:3px;border-block:1px solid currentColor}
+.pixelshed-app .px-preview-feedback{padding:12px 24px;color:var(--px-muted)}
+.pixelshed-app .px-preview-feedback span{display:block}
+.pixelshed-app .px-file-body{min-width:0}
+.pixelshed-app .px-file .px-name{font-weight:600;overflow-wrap:anywhere}
+.pixelshed-app .px-file .px-res{margin-inline-start:auto;text-align:end;font-variant-numeric:tabular-nums;flex:none}
+.pixelshed-app .px-file:not(:has(.px-ok)) .px-res{font-weight:400}
+.pixelshed-app .px-file .px-help:empty{display:none}
+.pixelshed-app .px-chip{display:inline-flex;gap:6px;align-items:center;padding:2px 10px 2px 8px;border-radius:999px;font-size:12px;font-weight:600}
+.pixelshed-app .px-chip::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;flex:none}
+.pixelshed-app .px-chip.px-ok{background:var(--px-ok-soft);color:var(--px-ok)}
+.pixelshed-app .px-chip.px-low{background:var(--px-low-soft);color:var(--px-low)}
+.pixelshed-app .px-chip.px-out{background:var(--px-out-soft);color:var(--px-out)}
+.pixelshed-app .px-chip.px-work{background:var(--px-accent-soft);color:var(--px-accent)}
+.pixelshed-app .px-bar{height:4px;background:#e4e5f2;border-radius:2px;margin-top:6px;overflow:hidden;width:160px;max-width:100%}
+.pixelshed-app .px-bar i{display:block;height:100%;width:60%;background:var(--px-accent);animation:px-pending 1.4s ease-in-out infinite alternate}
+@keyframes px-pending{from{transform:translateX(-20%)}to{transform:translateX(85%)}}
+.pixelshed-app .px-note{display:flex;gap:12px;padding:12px 16px;border-radius:5px;margin:16px 24px}
+.pixelshed-app .px-note.px-err{background:var(--px-out-soft);color:#7f1d1d}
+.pixelshed-app .px-empty{text-align:center;padding:32px 24px}
+.pixelshed-app .px-empty h2{margin:8px 0;font-size:16px}
+.pixelshed-app .px-empty p{margin:0 auto;max-width:48ch;color:var(--px-muted)}
+.pixelshed-app.px-modal{width:560px;max-width:100%;background:var(--px-surface);border:1px solid var(--px-line);border-radius:var(--px-radius);overflow:hidden;text-align:start}
+.pixelshed-app.px-modal h3{margin:0;padding:12px 16px;border-bottom:1px solid var(--px-line);font-size:14px;line-height:1.5}
+.pixelshed-app .px-files{margin:0;padding:0;list-style:none;max-height:340px;overflow:auto}
+.pixelshed-app:is(.px-upload--modal,.px-upload--grid,.px-upload--editor) .px-files{max-height:clamp(96px,calc(100vh - 190px),340px)}
+.pixelshed-app.px-opt{margin-block:8px;text-align:center}
+.pixelshed-app.px-opt input{margin-inline-end:6px}
+#drag-drop-area .pixelshed-app.px-opt{margin:10px 0 0}
+.block-editor-media-placeholder .px-opt{width:100%;text-align:start}
+.pixelshed-app.px-upload--inline,.pixelshed-app.px-upload--modal{margin:12px auto}
+.pixelshed-app.px-upload--grid,.pixelshed-app.px-upload--editor{inset-inline-end:16px;max-width:calc(100% - 32px);box-shadow:0 1px 3px rgb(0 0 0 / 12%)}
+.pixelshed-app.px-upload--grid,.pixelshed-app.px-upload--editor{position:fixed;inset-block-end:24px;z-index:1000}
+.pixelshed-app .px-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+
+@media (max-width:700px){
+  .pixelshed-app .px-row,.pixelshed-app .px-compare{grid-template-columns:minmax(0,1fr)}
+  .pixelshed-app .px-actions .px-btn{grid-column:1}
+  .pixelshed-app .px-file{flex-wrap:wrap}
+}
+

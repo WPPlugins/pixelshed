@@ -1,0 +1,403 @@
+# Copyright (C) Pixelshed contributors
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Pixelshed 0.9.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: pixelshed\n"
+
+#. translators: 1: Original file size. 2: Compressed file size.
+#: assets/pixelshed-admin.js:237
+msgid "%1$s → %2$s"
+msgstr ""
+
+#. translators: %s: File size in bytes.
+#: assets/pixelshed-admin.js:122 assets/pixelshed-settings.js:84
+msgid "%s B"
+msgstr ""
+
+#. translators: %s: File size in kilobytes.
+#: assets/pixelshed-admin.js:119 assets/pixelshed-settings.js:81
+msgid "%s KB"
+msgstr ""
+
+#. translators: %s: File size in megabytes.
+#: assets/pixelshed-admin.js:115 assets/pixelshed-settings.js:77
+msgid "%s MB"
+msgstr ""
+
+#: assets/pixelshed-admin.js:26 assets/pixelshed-settings.js:45
+msgid "16-bit PNG is kept to preserve its color depth."
+msgstr ""
+
+#: assets/pixelshed-admin.js:25 assets/pixelshed-settings.js:44
+msgid "Animated images are kept as is."
+msgstr ""
+
+#: includes/class-settings.php:258
+msgid "Applied to supported upload controls in WordPress."
+msgstr ""
+
+#: includes/class-settings.php:228
+msgid "Average size reduction"
+msgstr ""
+
+#: includes/class-settings.php:220
+msgid "Average unavailable for earlier uploads"
+msgstr ""
+
+#: assets/pixelshed-admin.js:22 assets/pixelshed-settings.js:42
+msgid "Below the minimum file size."
+msgstr ""
+
+#: includes/class-settings.php:312
+msgid "Checking WebP support in this browser…"
+msgstr ""
+
+#: assets/pixelshed-settings.js:248
+msgid "Choose a JPEG, PNG or WebP to compare."
+msgstr ""
+
+#: includes/class-settings.php:354
+msgid "Choose image"
+msgstr ""
+
+#: includes/class-settings.php:261
+msgid "Compress on upload"
+msgstr ""
+
+#. translators: 1: File name. 2: Position in the batch. 3: Total files in the batch.
+#: assets/pixelshed-admin.js:218
+msgid "Compressing %1$s (%2$s of %3$s)…"
+msgstr ""
+
+#: assets/pixelshed-admin.js:212 assets/pixelshed-settings.js:196
+msgid "Compressing…"
+msgstr ""
+
+#: includes/class-settings.php:257
+msgid "Compression"
+msgstr ""
+
+#: assets/pixelshed-admin.js:42 assets/pixelshed-settings.js:56
+msgid "Compression did not make the file smaller."
+msgstr ""
+
+#: includes/class-settings.php:375
+msgid "Compression removes EXIF metadata and original color profiles."
+msgstr ""
+
+#: includes/class-settings.php:241
+msgid "Compression runs in your browser. Uploads go straight to your WordPress site."
+msgstr ""
+
+#: assets/pixelshed-admin.js:39 assets/pixelshed-settings.js:57
+msgid "Compression timed out."
+msgstr ""
+
+#: assets/pixelshed-admin.js:40
+msgid "Compression was cancelled."
+msgstr ""
+
+#: assets/pixelshed-admin.js:43 assets/pixelshed-settings.js:58
+msgid "Compression was unavailable for this file."
+msgstr ""
+
+#: includes/class-settings.php:303
+msgid "Convert JPEG images and optionally PNG images without transparency. Your site, browser and upload field must support WebP."
+msgstr ""
+
+#: includes/class-settings.php:305
+msgid "Convert images to WebP"
+msgstr ""
+
+#: assets/pixelshed-admin.js:31 assets/pixelshed-settings.js:50
+msgid "Could not safely locate the end of the main JPEG picture."
+msgstr ""
+
+#: includes/class-settings.php:324
+msgid "Everyone who can upload"
+msgstr ""
+
+#: assets/pixelshed-admin.js:35 assets/pixelshed-settings.js:54
+msgid "Files over 24 MB are kept as is."
+msgstr ""
+
+#: includes/class-settings.php:266
+msgid "For JPEG and WebP. Higher values retain more detail."
+msgstr ""
+
+#: assets/pixelshed-admin.js:24
+msgid "GIF images are kept as is."
+msgstr ""
+
+#: assets/pixelshed-admin.js:34 assets/pixelshed-settings.js:53
+msgid "Image dimensions exceed the compression limit."
+msgstr ""
+
+#: assets/pixelshed-admin.js:36 assets/pixelshed-settings.js:55
+msgid "Image exceeds the compression memory limit."
+msgstr ""
+
+#: includes/class-settings.php:374
+msgid "Image preview is unavailable until JavaScript is running."
+msgstr ""
+
+#: includes/class-settings.php:214
+msgid "Images compressed"
+msgstr ""
+
+#: includes/class-settings.php:307
+msgid "Include PNG images without transparency"
+msgstr ""
+
+#: includes/class-settings.php:293
+msgid "KB"
+msgstr ""
+
+#: includes/class-settings.php:299
+msgid "Keep HDR, multi-picture and motion photos untouched"
+msgstr ""
+
+#: includes/class-settings.php:276
+msgid "Larger images are scaled down. Use 0 for no limit."
+msgstr ""
+
+#: includes/class-settings.php:284
+msgid "Maximum height"
+msgstr ""
+
+#: includes/class-settings.php:275
+msgid "Maximum size"
+msgstr ""
+
+#: includes/class-settings.php:282
+msgid "Maximum width"
+msgstr ""
+
+#: includes/class-settings.php:279
+msgid "Maximum width and height in pixels"
+msgstr ""
+
+#: includes/class-settings.php:236
+msgid "No images compressed yet"
+msgstr ""
+
+#: includes/class-settings.php:365
+msgid "Original"
+msgstr ""
+
+#: assets/pixelshed-admin.js:239
+msgid "Original kept"
+msgstr ""
+
+#: includes/class-settings.php:229
+msgid "Original sizes are reported by the uploader."
+msgstr ""
+
+#: assets/pixelshed-admin.js:32 assets/pixelshed-settings.js:51
+msgid "PNG files with advanced color information are kept as is."
+msgstr ""
+
+#: assets/pixelshed-admin.js:33 assets/pixelshed-settings.js:52
+msgid "PNG files with compressed or large metadata are kept as is."
+msgstr ""
+
+#: includes/class-settings.php:353
+msgid "Pick a photo to see the result with your settings. It stays in this browser tab."
+msgstr ""
+
+#: includes/class-settings.php:136 includes/class-settings.php:137 includes/class-settings.php:369 includes/class-settings.php:396
+msgid "Pixelshed"
+msgstr ""
+
+#: uninstall.php:21
+msgid "Pixelshed cleanup is incomplete. Click Delete again to continue. If cleanup keeps stopping, check the pixelshed_cleanup_failures option and see Multisite cleanup in the readme."
+msgstr ""
+
+#: assets/pixelshed-admin.js:23 assets/pixelshed-settings.js:43
+msgid "Pixelshed could not identify a supported image format."
+msgstr ""
+
+#: assets/pixelshed-admin.js:127
+msgid "Pixelshed upload compression"
+msgstr ""
+
+#. Plugin name.
+#: pixelshed.php:3
+msgid "Pixelshed – Image Optimizer & Compressor (WebP, JPEG, PNG)"
+msgstr ""
+
+#: assets/pixelshed-admin.js:30 assets/pixelshed-settings.js:49
+msgid "Progressive JPEGs with more than 32 scans are kept as is."
+msgstr ""
+
+#: includes/class-settings.php:265
+msgid "Quality"
+msgstr ""
+
+#. Plugin description.
+#: pixelshed.php:4
+msgid "Resize and compress JPEG, PNG and WebP in your browser before uploading images to WordPress."
+msgstr ""
+
+#: includes/class-settings.php:340
+msgid "Save changes"
+msgstr ""
+
+#. translators: %s: Percentage of the file size saved.
+#: assets/pixelshed-admin.js:235
+msgid "Saved %s"
+msgstr ""
+
+#. translators: %s: Percentage of the file size saved.
+#: assets/pixelshed-settings.js:169
+msgid "Saved %s."
+msgstr ""
+
+#: includes/class-settings.php:216
+msgid "Saved before upload"
+msgstr ""
+
+#: includes/class-savings.php:260
+msgid "Savings require a recent image upload and a plausible original file size."
+msgstr ""
+
+#: includes/class-settings.php:325
+msgid "Selected roles"
+msgstr ""
+
+#: includes/class-settings.php:329
+msgid "Selected roles still need permission to upload files. An empty selection turns compression off for everyone in this mode."
+msgstr ""
+
+#: includes/class-settings.php:292
+msgid "Skip files smaller than, KB"
+msgstr ""
+
+#: includes/class-settings.php:290
+msgid "Skip small files"
+msgstr ""
+
+#: assets/pixelshed-admin.js:239
+msgid "Skipped"
+msgstr ""
+
+#: assets/pixelshed-admin.js:38
+msgid "The wait for compression timed out."
+msgstr ""
+
+#: assets/pixelshed-admin.js:29 assets/pixelshed-settings.js:48
+msgid "This JPEG has more metadata than the compression limit allows."
+msgstr ""
+
+#: assets/pixelshed-admin.js:28 assets/pixelshed-settings.js:47
+msgid "This JPEG uses an encoding Pixelshed cannot compress."
+msgstr ""
+
+#: includes/class-settings.php:314
+msgid "This WordPress site does not support WebP conversion for your account."
+msgstr ""
+
+#: includes/class-settings.php:359 assets/pixelshed-admin.js:41
+msgid "This browser cannot compress images."
+msgstr ""
+
+#: assets/pixelshed-settings.js:219
+msgid "This browser cannot encode WebP. Conversion is unavailable here."
+msgstr ""
+
+#: assets/pixelshed-admin.js:37
+msgid "This selection reached the compression memory limit."
+msgstr ""
+
+#: includes/class-settings.php:210
+msgid "Total savings"
+msgstr ""
+
+#: includes/class-settings.php:352
+msgid "Try it"
+msgstr ""
+
+#: includes/class-settings.php:262
+msgid "Turn on"
+msgstr ""
+
+#: includes/class-settings.php:237
+msgid "Upload an image to the Media Library to see your savings here."
+msgstr ""
+
+#: assets/pixelshed-admin.js:21
+msgid "Upload as is was selected."
+msgstr ""
+
+#: assets/pixelshed-admin.js:138
+msgid "Upload as is, without compression (this time only)"
+msgstr ""
+
+#: includes/class-settings.php:328
+msgid "Upload roles"
+msgstr ""
+
+#: includes/class-savings.php:241
+msgid "Upload savings could not be recorded."
+msgstr ""
+
+#: includes/class-savings.php:201
+msgid "Upload savings reached the recording limit. Try again in a minute."
+msgstr ""
+
+#: assets/pixelshed-admin.js:129
+msgid "Uploading"
+msgstr ""
+
+#: includes/class-settings.php:360
+msgid "Uploads still work normally. Try a current version of Chrome, Edge, Firefox or Safari."
+msgstr ""
+
+#: assets/pixelshed-admin.js:204
+msgid "Waiting for compression…"
+msgstr ""
+
+#: includes/class-settings.php:302
+msgid "WebP"
+msgstr ""
+
+#: assets/pixelshed-settings.js:218
+msgid "WebP conversion is available in this browser."
+msgstr ""
+
+#: includes/class-settings.php:298
+msgid "When this is off (the default), compression keeps the main picture and removes HDR gain maps, extra pictures, motion photo videos and phone maker data stored after the picture."
+msgstr ""
+
+#: includes/class-settings.php:321
+msgid "Who"
+msgstr ""
+
+#: includes/class-savings.php:70
+msgid "You cannot record upload savings. Reload the page and try again."
+msgstr ""
+
+#: assets/pixelshed-admin.js:27 assets/pixelshed-settings.js:46
+msgid "Your JPEG preservation setting kept the original file."
+msgstr ""
+
+#: includes/class-settings.php:285
+msgid "px, height"
+msgstr ""
+
+#: includes/class-settings.php:280
+msgid "px, longest side"
+msgstr ""
+
+#: includes/class-settings.php:283
+msgid "px, width"
+msgstr ""
+
+#. translators: %s: Percentage reduction in size.
+#: includes/class-settings.php:225
+msgid "−%s%%"
+msgstr ""
